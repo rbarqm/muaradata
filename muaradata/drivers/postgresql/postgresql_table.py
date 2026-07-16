@@ -34,6 +34,6 @@ class PostgresTableGenerator(BaseTableGenerator):
         if drop_table:
             self.client.execute(f"DROP TABLE IF EXISTS {table_name}")
 
-        self.client.execute(ddl)        
+        self.client.execute(ddl)
         
         return True

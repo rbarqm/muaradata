@@ -38,7 +38,7 @@ def get_client(aim, exec=False):
 
 
 @with_retry(retry_cfg_run)
-def fetch_data(query, aim="iriis_ch"):
+def fetch_data(query, aim="sample_db"):
     client, driver = get_client(aim)
     with console.status("[bold green]Executing Query") as status:
         df = client.query(query)
@@ -59,7 +59,7 @@ def run_query(query, aim):
 
 
 @with_retry(retry_cfg_exec)
-def exec_query(query, aim="iriis_ch"):
+def exec_query(query, aim="sample_db"):
     client, driver = get_client(aim)
     with console.status("Executing Query") as status:
         client.execute(query)        
@@ -78,7 +78,7 @@ def run_exec(query, aim):
     return exec_query(query, aim)
 
 
-def insert_data(result, aim="iriis_ch", nama_table=None, nama_table_ch=None, nama_table_pg=None, kolom=None, truncate=False, rename_kolom=None):
+def insert_data(result, aim="sample_db", nama_table=None, nama_table_ch=None, nama_table_pg=None, kolom=None, truncate=False, rename_kolom=None):
     if kolom is None:
         raise ValueError("Missing required parameter: kolom")
     
@@ -113,7 +113,7 @@ def insert_data(result, aim="iriis_ch", nama_table=None, nama_table_ch=None, nam
 
 def generate_table(
     df,
-    aim="iriis_ch",
+    aim="sample_db",
     nama_table=None,    
     drop_table=True,
     ingest_data=True,    

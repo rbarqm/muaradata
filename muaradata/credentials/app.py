@@ -604,7 +604,7 @@ def cred_edit():
     user = input(f"Username [{f['username']}]: ").strip() or f['username']
     pw   = input_pass("Password (kosong=skip)", hide=not is_admin()) or f['password']
     db   = input(f"Database [{f['database']}]: ").strip() or f['database']
-    mtd, drv = _pick_driver(f['methode'], f['driver'])
+    mtd, drv, port = _pick_driver(f['methode'], f['driver'], port)
 
     use_tun, nm_tun = f['use_tunnel'], f['name_tunnel']
     if input("Ubah pengaturan tunnel? (Y/N): ").strip().upper() == 'Y':

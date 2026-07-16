@@ -10,7 +10,7 @@ except ImportError:
 
 setup(
     name="muaradata",
-    version="0.1.0",
+    version="0.1.1",
     author="Redian Barqy M",
     author_email="rbm.eki@gmail.com",
     description="Pustaka Python untuk koneksi multi-database dengan fitur auto-retry dan SSH tunneling.",
@@ -32,6 +32,7 @@ setup(
         "tabulate",
         "cryptography",
         "platformdirs",
+        "torch"
     ],
     
     classifiers=[
