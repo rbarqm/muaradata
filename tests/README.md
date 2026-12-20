@@ -42,7 +42,7 @@ It provides an interactive CLI menu to:
 
 Additionally, the project expects a custom library:
 
-    iriis_connection_library
+    muaradata
 
 This library must expose the following functions:
 
@@ -221,8 +221,8 @@ Basic error handling includes:
 ## 🧾 Lisensi & Informasi
 
 **Author:** Redian Barqy Muhammad  
-**Email:** redian.muhammad@sigma.co.id  
-**Copyright:** © 2025 IRIIS Project  
+**Email:** rbm.eki@gmail.com  
+**Copyright:** © 2026 MuaraData Project  
 
 
 MIT License
