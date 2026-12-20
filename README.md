@@ -1,11 +1,11 @@
 ![Logo Proyek](./assets/muaradata_logo.svg)
 
-# 📚 MUARA DATA
+---
 
 ![Python](https://img.shields.io/badge/python-3.7%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**MUARA DATA** adalah pustaka Python yang memudahkan Anda **terhubung ke berbagai jenis database (ex. ClickHouse dan PostgreSQL)**, menjalankan query dengan **retry otomatis**, serta **memasukkan data DataFrame ke database** dengan konversi tipe data otomatis.
+📚 **MUARA DATA** adalah pustaka Python yang memudahkan Anda **terhubung ke berbagai jenis database (ex. ClickHouse dan PostgreSQL)**, menjalankan query dengan **retry otomatis**, serta **memasukkan data DataFrame ke database** dengan konversi tipe data otomatis.
 
 ---
 
@@ -295,7 +295,7 @@ Contoh penggunaan:
 
 **Author    :** Redian Barqy Muhammad  
 **Email :** rbm.eki@gmail.com    
-**Copyright :** © 2024 MuaraData Project  
+**Copyright :** © 2026 MuaraData Project  
 
 
 MIT License
