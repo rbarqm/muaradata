@@ -63,7 +63,8 @@ MAP_DRIVER = {
     '1': ['Clickhouse TCP', 'clickhouse', '9000'],
     '2': ['Clickhouse HTTP', 'clickhouse', '8123'],
     '3': ['PostgreSQL', 'postgresql', '5432'],
-    '4': ['MySQL / MariaDB', 'mysql', '3306'],
+    '4': ['MySQL', 'mysql', '3306'],
+    '5': ['MariaDB', 'mariadb', '3306'],
 }
 
 SESSION: dict = {"user": None}

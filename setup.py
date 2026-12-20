@@ -26,6 +26,7 @@ setup(
         "clickhouse-driver",
         "clickhouse-connect",
         "mysql-connector-python",
+        "pymysql",
         "sshtunnel",
         "tqdm",
         "rich",

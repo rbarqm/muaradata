@@ -1,4 +1,5 @@
 backup_credentials/
+venv/
 *.csv
 *.csv.*
 *pycache
