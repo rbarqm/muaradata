@@ -34,11 +34,10 @@ It provides an interactive CLI menu to:
 -   Python **3.7+**
 -   Required Python packages:
 
-```{=html}
-<!-- -->
 ```
     pandas
     tabulate
+```
 
 Additionally, the project expects a custom library:
 
@@ -102,6 +101,8 @@ Example:
     1;jump_server;127.0.0.1
     2;analytics_tunnel;127.0.0.2
 
+
+##### * The code shown is just a general example. In reality the sensitive data would be stored in an encrypted format **(using Fernet symmetric encryption)** and would only be accessible via the correct decryption key. The storage locations and associated config would be hidden.
 ------------------------------------------------------------------------
 
 ## Usage
@@ -143,15 +144,15 @@ or
 -   Enter the **Conn ID**.
 -   A simple SQL query is executed:
 
-```{=html}
-<!-- -->
-```
+```{=sql}
     SELECT 'Connected to <connection_name>' as response
+```
+    
 
 Example output:
-
+```
     Connected to prod_db
-
+```
 ------------------------------------------------------------------------
 
 ## How It Works
@@ -164,9 +165,9 @@ Example output:
 4.  Executes query via:
 
 ```{=html}
-<!-- -->
-```
     run_query(sql, aim=<connection_name>)
+```
+    
 
 ------------------------------------------------------------------------
 
@@ -177,9 +178,8 @@ Example output:
 3.  Attempts socket connection:
 
 ```{=html}
-<!-- -->
-```
     socket.create_connection((host, port), timeout=3)
+```
 
 Default port:
 
