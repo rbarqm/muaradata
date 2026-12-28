@@ -1,4 +1,4 @@
-# 🗄️ IRIIS — Credential Manager CLI
+# 🗄️ Muara Data — Credential Manager CLI
 
 ![Python](https://img.shields.io/badge/python-3.7%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -101,9 +101,9 @@ python app.py
 atau jalankan:
 
 ```bash
-iriisdb
+muaradata
 ```
-Setelah install package `iriis_connection_library`
+Setelah install package `muaradata`
 
 ---
 
@@ -270,6 +270,7 @@ Field credential yang disimpan:
 | 2 | `psycopg2` | `postgresql` |
 | 3 | `clickhouse_connect` | `clickhouse` |
 | 4 | `mysql` | `mysql` |
+| 5 | `mariadb` | `mariadb` |
 
 ### Operasi Credential
 
@@ -423,8 +424,8 @@ disarankan menggunakan layanan secret management seperti:
 
 **Author:** Redian Barqy Muhammad
 
-**Email:** redian.muhammad@sigma.co.id
+**Email:** rbm.eki@gmail.com
 
-**Copyright:** © 2025 IRIIS Project
+**Copyright:** © 2026 MuaraData Project
 
 MIT License

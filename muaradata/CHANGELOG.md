@@ -26,8 +26,8 @@
 
 ### Added
 - Menambahkan Command Line Interface (CLI) melalui `entry_points`.
-- Alias perintah `iriisdb` untuk menjalankan manajemen kredensial (`manage_credentials`).
-- Alias perintah `test_iriisdb` untuk menjalankan unit testing.
+- Alias perintah `muaradb` untuk menjalankan manajemen kredensial (`manage_credentials`).
+- Alias perintah `muaradb test` untuk menjalankan unit testing.
 
 ### Fixed
 - Memperbaiki struktur package agar mendukung fungsi callable dari terminal.
@@ -61,12 +61,27 @@
 
 ## [0.2.8] - 2026-06-02
 
-### Fixing		
+### Fixing
 - Credential Manager key
 - Simplify API file
 
 ### Added
 - Function Copy Table 
 - Driver MySQL All function
+- Alias perintah `muaradb peek` untuk mengintip isi credential
+- Alias perintah `muaradb tunnel` untuk mengintip isi configurasi tunnel.
+- Alias perintah `muaradb reset` untuk mereset total configurasi credential dan tunnel.
 
-## []
+## [0.2.9] - 2026-12-20
+
+### Added
+- Driver connection to MariaDB
+- Add MariaDB Registry in Core Registry
+
+### Changed
+- Update install requirement in setup file
+
+### Fixing
+- MySQL connection lost connection
+- MySQL read query
+

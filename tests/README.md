@@ -40,9 +40,9 @@ It provides an interactive CLI menu to:
 ```
 
 Additionally, the project expects a custom library:
-```
+
     muaradata
-```
+
 This library must expose the following functions:
 
 -   `run_query(sql, aim)`
